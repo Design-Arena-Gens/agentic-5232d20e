@@ -1,0 +1,17 @@
+import './globals.css';
+import { Noto_Kufi_Arabic } from 'next/font/google';
+
+const notoKufi = Noto_Kufi_Arabic({ subsets: ['arabic'], weight: ['400','500','700'], variable: '--font-arabic' });
+
+export const metadata = {
+  title: '???: ????? ??????',
+  description: '??? ???? ???? ?? ??? ????? ??? ????? ?????? ????????.',
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="ar" dir="rtl">
+      <body className={`${notoKufi.variable} font-ar text-[#0f172a] bg-[#f8fafc]`}>{children}</body>
+    </html>
+  );
+}
